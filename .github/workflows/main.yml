@@ -1,0 +1,13 @@
+name: Disable Workflow Video
+
+one:
+  push:
+    branches: [ main ]concurrency: 
+
+jobs:
+  disable:
+    runs-on: ubuntu-latest
+
+    steps:
+       - name: Sanjeet
+         run: echo "Disable Workflow Video DevOps"
