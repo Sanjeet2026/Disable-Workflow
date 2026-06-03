@@ -1,6 +1,6 @@
 name: Disable Workflow Video
 
-one:
+on:
   push:
     branches: [ main ]
 
