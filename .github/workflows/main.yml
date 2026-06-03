@@ -2,7 +2,7 @@ name: Disable Workflow Video
 
 one:
   push:
-    branches: [ main ]concurrency: 
+    branches: [ main ]
 
 jobs:
   disable:
